@@ -4,7 +4,7 @@ import { HomePage } from '../ui/HomePage';
 
 it('provides the logo and one search field on the minimal home page', () => {
   render(<HomePage />);
-  expect(screen.getByRole('link', { name: 'DenVik INZO' })).toHaveAttribute(
+  expect(screen.getByRole('link', { name: 'DenVik INIZIO' })).toHaveAttribute(
     'href',
     '/',
   );

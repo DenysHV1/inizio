@@ -23,7 +23,7 @@ describe('Brand', () => {
     render(
       <Brand
         name="DenVik"
-        company="INZO"
+        company="INIZIO"
         href="/about"
         target="_blank"
         rel="noopener"

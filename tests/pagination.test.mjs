@@ -77,7 +77,7 @@ test('HTTP pages validate input and preserve search and 404 document routes', as
   const dist = await mkdtemp(join(tmpdir(), 'denvik-pages-'));
   await writeFile(
     join(dist, 'index.html'),
-    '<!doctype html><title>DenVik INZO</title>',
+    '<!doctype html><title>DenVik INIZIO</title>',
   );
   const server = createApp({
     dist,
@@ -102,7 +102,7 @@ test('HTTP pages validate input and preserve search and 404 document routes', as
   );
   const page = await fetch(`${base}/search?q=React&page=2`);
   assert.equal(page.status, 200);
-  assert.ok((await page.text()).includes('DenVik INZO'));
+  assert.ok((await page.text()).includes('DenVik INIZIO'));
   assert.equal((await fetch(`${base}/assets/missing.js`)).status, 404);
   assert.equal((await fetch(`${base}/%`)).status, 400);
   assert.equal((await fetch(`${base}/api/health`)).status, 200);
@@ -110,7 +110,7 @@ test('HTTP pages validate input and preserve search and 404 document routes', as
   const notFound = await fetch(`${base}/unknown-page`, htmlRequest);
   assert.equal(notFound.status, 404);
   assert.match(notFound.headers.get('Content-Type'), /text\/html/);
-  assert.ok((await notFound.text()).includes('DenVik INZO'));
+  assert.ok((await notFound.text()).includes('DenVik INIZIO'));
   const missingAsset = await fetch(`${base}/assets/missing.js`, htmlRequest);
   assert.equal(missingAsset.status, 404);
   assert.match(missingAsset.headers.get('Content-Type'), /application\/json/);

@@ -12,6 +12,6 @@ if (
 ) {
   const port = Number(process.env.PORT) || 3001;
   createApp().listen(port, '0.0.0.0', () =>
-    console.log(`DenVik INZO server ready on port ${port}`),
+    console.log(`DenVik INIZIO server ready on port ${port}`),
   );
 }

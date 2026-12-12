@@ -1,4 +1,4 @@
-# DenVik INZO
+# DenVik INIZIO
 
 A minimal app for searching Google without ads. View organic results on a
 separate page, browse more pages and download the current results as JSON. Built
