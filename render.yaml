@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: inizio-search
+    runtime: node
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SERPAPI_API_KEY
+        sync: false

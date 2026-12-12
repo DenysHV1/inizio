@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.env
+.env.*
+9865
+id_ed25519*
+*.pem
+*.key
+*.zip
+
+coverage
+

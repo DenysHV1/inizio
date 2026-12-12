@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: Arial, Helvetica, sans-serif;
+  --color-brand: #244737;
+  --color-brand-muted: #718368;
+  --color-brand-ink: #20352c;
+  --color-brand-accent: #bdd58a;
+}
+
+/* Shared tracks keep the header input and result column exactly aligned. */
+@utility grid-cols-search {
+  grid-template-columns:
+    max(24px, calc((100% - 1120px) / 2 + 24px))
+    max-content 42px minmax(0, 640px) minmax(24px, 1fr);
+}
